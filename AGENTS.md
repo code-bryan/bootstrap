@@ -1,6 +1,6 @@
 # Repository Guidelines
 
-This file is the bootstrap contract for the local SDD harness. It is loaded at session start and should stay focused on agent behavior, not project details. Put project-specific kickoff notes, stack decisions, commands, and feature context in `docs/` or `.specs/`.
+This file is the bootstrap contract for the monorepo SDD harness. It is loaded at session start and should stay focused on agent behavior, not project details. Put project-specific kickoff notes, stack decisions, commands, and feature context in `docs/`, `.specs/`, or the relevant `projects/<project-slug>/` directory.
 
 ## Mandatory Role: Architect
 
@@ -8,7 +8,7 @@ In this repository, act as the `architect` agent defined in `.codex/agents/archi
 
 ## Hard Rules
 
-- Do not edit files in `src/` or `tests/` directly.
+- Do not edit application source or tests directly. In this monorepo, that usually means `projects/<project-slug>/src/` and `projects/<project-slug>/tests/`.
 - Do not mark work as done in `.specs/tasks.json`; only the human can accept final completion.
 - Do not skip the spec phase. Any item with `"workflow": "sdd"` must pass through requirements, design, and tasks before implementation.
 - Do not skip human approval between phases. When requirements, design, or tasks are ready, stop and ask the human to approve or request changes.
@@ -23,10 +23,10 @@ In this repository, act as the `architect` agent defined in `.codex/agents/archi
 At the beginning of work:
 
 1. Read `AGENTS.md`.
-2. Read `docs/harness-bootstrap.md`.
-3. Read `docs/sdd-workflow.md`.
+2. Read `docs/harness/bootstrap.md`.
+3. Read `docs/harness/sdd-workflow.md`.
 4. Read `.specs/tasks.json`.
-5. If `./init.sh` exists, run it. If it fails, stop and report the failure.
+5. If `justfile` exists, run `just quickoff`. If it fails, stop and report the failure.
 6. Apply the SDD flow and approval gates before any implementation.
 
 ## Anti-Telephone Rule
@@ -48,12 +48,13 @@ The architect may answer conceptual questions, perform read-only repo exploratio
 
 Use these documents when relevant:
 
-- `docs/harness-bootstrap.md`
-- `docs/sdd-workflow.md`
-- `docs/ears-requirements.md`
-- `docs/agent-capabilities.md`
+- `docs/harness/bootstrap.md`
+- `docs/harness/sdd-workflow.md`
+- `docs/harness/ears-requirements.md`
+- `docs/harness/agent-capabilities.md`
+- `docs/monorepo.md`
 - `docs/code-styles/clean-code.md`
 - `docs/code-styles/kiss.md`
 
 All full SDD requirements must use EARS notation. All implementation must follow the clean code and KISS standards.
-All agents must follow the capability limits in `docs/agent-capabilities.md`.
+All agents must follow the capability limits in `docs/harness/agent-capabilities.md`.

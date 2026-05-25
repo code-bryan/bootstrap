@@ -1,4 +1,63 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "001",
+      "project": "api",
+      "slug": "api-fastapi-example",
+      "title": "FastAPI Example Items API",
+      "type": "project-kickoff",
+      "status": "in_progress",
+      "workflow": "sdd",
+      "phase": "implementation",
+      "docs": {
+        "requirements": ".specs/api-fastapi-example/requirements.md",
+        "design": ".specs/api-fastapi-example/design.md",
+        "tasks": ".specs/api-fastapi-example/tasks.md"
+      },
+      "approvals": {
+        "requirements": true,
+        "design": true,
+        "tasks": true,
+        "implementation": false
+      }
+    },
+    {
+      "id": "002",
+      "project": "web",
+      "slug": "bun-nextjs-frontend-setup",
+      "title": "Bun Next.js Frontend Workspace Setup",
+      "type": "project-kickoff",
+      "status": "in_progress",
+      "workflow": "sdd",
+      "phase": "implementation",
+      "docs": {
+        "requirements": ".specs/bun-nextjs-frontend-setup/requirements.md",
+        "design": ".specs/bun-nextjs-frontend-setup/design.md",
+        "tasks": ".specs/bun-nextjs-frontend-setup/tasks.md"
+      },
+      "approvals": {
+        "requirements": true,
+        "design": true,
+        "tasks": true,
+        "implementation": false
+      }
+    },
+    {
+      "id": "003",
+      "project": "root",
+      "slug": "global-editorconfig",
+      "title": "Global EditorConfig",
+      "type": "tooling",
+      "status": "in_progress",
+      "workflow": "lightweight",
+      "phase": "implementation",
+      "docs": {
+        "notes": ".specs/global-editorconfig/notes.md"
+      },
+      "approvals": {
+        "implementation": false
+      }
+    }
+  ]
 }

@@ -6,10 +6,10 @@ Agents should use the smallest capability set needed to complete their role. Pre
 
 | Agent | Sandbox | May Edit | May Run Commands | May Spawn/Coordinate |
 | --- | --- | --- | --- | --- |
-| `architect` | `workspace-write` | Harness docs, `.specs/`, config | Read-only checks, `./init.sh` if present | Yes |
+| `architect` | `workspace-write` | Harness docs, `.specs/`, root config | Read-only checks, `just quickoff` if configured | Yes |
 | `scout` | `read-only` | Nothing | Read-only discovery commands | No |
 | `planner` | `workspace-write` | `.specs/` planning docs and task registry | Read-only checks | No |
-| `coder` | `workspace-write` | Approved app source/tests and directly required config | Build, format, lint, test commands | No |
+| `coder` | `workspace-write` | Approved target project source/tests and directly required config | Build, format, lint, test commands | No |
 | `reviewer` | `read-only` | Nothing | Read-only inspection and validation commands | No |
 
 ## General Rules

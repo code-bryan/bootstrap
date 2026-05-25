@@ -1,6 +1,6 @@
 # Architect-Led SDD Workflow
 
-This repository uses an architect-led workflow. The human communicates with the architect, and the architect coordinates scout, planner, coder, and reviewer agents.
+This monorepo uses an architect-led workflow. The human communicates with the architect, and the architect coordinates scout, planner, coder, and reviewer agents.
 
 ## Work Paths
 
@@ -8,7 +8,7 @@ Use full SDD for meaningful features, architecture changes, risky behavior, and 
 
 ## Full SDD Path
 
-1. The architect adds an item to `.specs/tasks.json` with `"workflow": "sdd"`.
+1. The architect identifies the target project and adds an item to `.specs/tasks.json` with `"workflow": "sdd"`.
 2. The planner drafts `.specs/<slug>/requirements.md` using EARS notation.
 3. The human approves requirements.
 4. The architect drafts or coordinates `.specs/<slug>/design.md`.
@@ -28,6 +28,7 @@ Use `"workflow": "lightweight"` in `.specs/tasks.json`. Add a `notes.md` file wh
 ```json
 {
   "id": "001",
+  "project": "project-slug",
   "slug": "feature-slug",
   "title": "Feature Title",
   "type": "feature",

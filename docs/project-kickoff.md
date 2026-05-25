@@ -1,10 +1,16 @@
 # Project Kickoff
 
-Use this document for project-specific setup decisions. Keep `AGENTS.md` focused on harness bootstrap.
+Use this document for monorepo and project-specific setup decisions. Keep `AGENTS.md` focused on harness bootstrap.
 
-## App Summary
+## Workspace Summary
 
 - Name:
+- Purpose:
+- Projects:
+
+## Project Summary
+
+- Project slug:
 - Purpose:
 - Target users:
 
@@ -27,14 +33,15 @@ npm test
 npm run build
 ```
 
-## Repository Layout
+## Monorepo Layout
 
-Document the actual app layout once source files are added.
+Document the actual workspace layout once projects are added.
 
 ```text
-src/
-tests/
-assets/
+projects/<project-slug>/
+  src/
+  tests/
+  assets/
 docs/
 .specs/
 ```

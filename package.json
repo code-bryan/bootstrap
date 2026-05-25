@@ -1,0 +1,20 @@
+{
+  "name": "quote-app",
+  "private": true,
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "install-web": "bun install",
+    "dev:web": "bun run --cwd projects/web dev",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:web": "bun run --cwd projects/web lint",
+    "test:web": "bun run --cwd projects/web test",
+    "build:web": "bun run --cwd projects/web build",
+    "check:web": "bun run --cwd projects/web check"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  }
+}
